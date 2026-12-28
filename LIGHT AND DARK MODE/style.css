@@ -1,0 +1,35 @@
+body {
+	background-color: white;
+	color: black;
+}
+
+body.dark {
+	background-color: black;
+	color: white;
+}
+
+#themeChange {
+	background-color: grey;
+	color: white;
+}
+
+.games {
+	background-color: grey;
+	color: black;
+	border: 1px solid black;
+	padding: 10px;
+	margin: 5px;
+}
+
+body.dark .games {
+	background-color: white;
+	color: red;
+		border: 1px solid red;
+	padding: 10px;
+	margin: 5px;
+}
+
+body.dark #themeChange {
+	background-color: white;
+	color: black;
+}
